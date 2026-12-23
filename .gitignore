@@ -1,0 +1,14 @@
+# Local dependencies and outputs
+node_modules/
+dist/
+build/
+coverage/
+*.log
+.DS_Store
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+!.env.sample
+.vercel/

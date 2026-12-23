@@ -1,5 +1,7 @@
 # Motion Studio — Hand Tracking Instrument
 
+> Browser-based gesture interaction using computer vision and generative audio.
+
 Animasi yang mengikuti gerakan tangan/jari, menggabungkan 4 konsep dalam satu
 pipeline hand-tracking: trail partikel, gambar di udara (air drawing), efek
 gestur, dan suara yang dikendalikan posisi tangan.
@@ -58,3 +60,7 @@ tangan ke kamera:
 
 Kalau HandLandmarker gagal load di device tertentu, coba ganti
 `delegate: 'GPU'` menjadi `delegate: 'CPU'` di `initHandLandmarker()`.
+
+## Privacy and verification
+
+Gunakan kamera hanya setelah memberi izin. Uji tracking, audio dan interaksi pada browser yang mendukung WebAssembly. `npm run build` adalah pemeriksaan build; belum ada skrip pengujian otomatis.
